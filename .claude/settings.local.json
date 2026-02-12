@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof:*)",
+      "Bash(xargs:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pkill:*)",
+      "mcp__tavily__tavily_research",
+      "mcp__tavily__tavily_search"
+    ]
+  }
+}
